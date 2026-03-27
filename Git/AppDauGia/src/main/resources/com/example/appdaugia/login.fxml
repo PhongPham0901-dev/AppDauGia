@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="692.0" prefWidth="1107.0" style="-fx-background-color: #1C254B;" styleClass="my-custom-node" stylesheets="@nen.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+   <cursor>
+      <Cursor fx:constant="DEFAULT" />
+   </cursor>
+   <children>
+      <VBox layoutX="658.0" layoutY="105.0" prefHeight="512.0" prefWidth="359.0" styleClass="my-custom-form" stylesheets="@nen.css">
+         <children>
+            <AnchorPane prefHeight="538.0" prefWidth="357.0">
+               <children>
+                  <Label alignment="CENTER" contentDisplay="CENTER" layoutX="124.0" layoutY="22.0" prefHeight="53.0" prefWidth="110.0" text="Login" textFill="WHITE">
+                     <font>
+                        <Font name="Arial Bold" size="26.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="36.0" layoutY="89.0" text="NAME" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="36.0" layoutY="156.0" prefHeight="17.0" prefWidth="58.0" text="EMAIL" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <TextField layoutX="29.0" layoutY="106.0" prefHeight="40.0" prefWidth="300.0" styleClass="my-custom-text" stylesheets="@nen.css" />
+                  <TextField layoutX="29.0" layoutY="173.0" prefHeight="40.0" prefWidth="300.0" styleClass="my-custom-text" stylesheets="@nen.css" />
+                  <Label layoutX="36.0" layoutY="223.0" prefHeight="17.0" prefWidth="128.0" text="PASSWORD" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <PasswordField layoutX="29.0" layoutY="240.0" prefHeight="40.0" prefWidth="300.0" styleClass="my-custom-text" stylesheets="@nen.css" />
+                  <Label layoutX="36.0" layoutY="292.0" prefHeight="17.0" prefWidth="58.0" text="EMAIL" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <DatePicker layoutX="29.0" layoutY="317.0" prefHeight="46.0" prefWidth="300.0" styleClass="my-custom-text" stylesheets="@nen.css" />
+               </children>
+            </AnchorPane>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
